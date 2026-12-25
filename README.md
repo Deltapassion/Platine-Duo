@@ -3,9 +3,9 @@
 **Logiciel de mix DJ libre — Free DJ mixing software**
 Windows · Mac · Linux · Android · iPhone · navigateur (Chrome, Edge, Opera tout navigateur gérant le MIDI)
 
-![Platine DUO en mode 4 voies](docs/captures/ecran-4v-fr.png)
+![Platine DUO en mode 4 voies](docs/captures/fr-06-quatre.jpg)
 
-▶️ **Vidéo de présentation** (3 minutes) : https://youtu.be/fyNd3IGrUDA
+▶️ **Vidéo de présentation** (4 min 30) : https://deltapassion.github.io/Platine-Duo/#video
 
 **Site : https://deltapassion.github.io/Platine-Duo/** · essai en ligne : https://deltapassion.github.io/Platine-Duo/app/
 
@@ -38,7 +38,7 @@ Free software licensed under the **GNU GPL version 2 or later**. Contact: deltap
 - **Sources** : vos fichiers, Audius et Jamendo (titres complets), Deezer (extraits de 30 s).
 - **10 langues** : français, English, español, português, italiano, Deutsch, Ελληνικά, Русский, 中文, 日本語. Thèmes, couleur de fond et contraste réglables.
 
-![Mode timeline](docs/captures/timeline-fr.png)
+![Mode timeline](docs/captures/fr-08-timeline.jpg)
 
 ![Sampleur](docs/captures/sampleur.png)
 
@@ -171,9 +171,9 @@ Cliquez sur [Signaler un bug](https://github.com/Deltapassion/Platine-Duo/issues
 **Free DJ mixing software**
 Windows · Mac · Linux · Android · iPhone · Browser (Chrome, Edge, Opera, or any browser that supports MIDI)
 
-![Platine DUO](docs/captures/screen-4v-en.png)
+![Platine DUO](docs/captures/en-06-quatre.jpg)
 
-![Timeline mode](docs/captures/timeline-en.png)
+![Timeline mode](docs/captures/en-08-timeline.jpg)
 
 - Two or four decks ("2 DECKS / 4 DECKS" switch at the top of the screen) with waveforms, BPM, sync, 8 hot cues, loops, effects, jog and pitch.
 - **Timeline mode** ("DECKS / TIMELINE" switch): **TIMELINE DJ MIX**, by DJ LATIN JAZZ & DJ CRISLATINO, built in. Library with tempo and key, a playlist that chains by itself, transitions set to the beat (tempo glides from one track to the next), volume, bass and treble curves, echo, flanger and reverb, headphone pre-listen of any track or transition during the mix, Auto DJ and party by styles, export to MP3, FLAC, WAV or AIFF.
